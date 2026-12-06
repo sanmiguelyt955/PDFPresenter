@@ -1,11 +1,10 @@
 {
  "name": "PDFPresenter",
- "version": "1.2.0",
+ "version": "1.2.1",
  "date": "2026-12-06",
  "notes": [
-  "Actualizaciones desde la app: aviso «Actualizar a…», novedades y un clic para instalar",
-  "Calidad de imagen: Rendimiento (720p), Alta (1080p) y Máxima (2K)",
-  "Al reabrir un PDF con otra calidad se prepara de nuevo"
+  "La ventana de actualización muestra la «Versión actual» y la «Versión de la actualización», para confirmar que de verdad es distinta",
+  "Si ya tienes la más reciente, lo dice claramente y no ofrece actualizar"
  ],
  "files": {
   ".gitignore": {
@@ -33,12 +32,12 @@
    "size": 1071
   },
   "package.json": {
-   "sha256": "49de22b53875e50b201c5063f0ad9e4ce9dbc519d006feb80a525051516b0a4b",
+   "sha256": "744633ffc9a1328b9bd50ba645f66c335438bd06a8ef8af6025e1bcd57357a9b",
    "size": 566
   },
   "public/css/app.css": {
-   "sha256": "03cda965d6925c906a63f6c9749e484badfce8b6df6b64112f4bb731886b4777",
-   "size": 18060
+   "sha256": "21957412b13f16333b113a51f275d103fa877e9d75bee0a4a561029d2fbc63be",
+   "size": 18336
   },
   "public/css/screen.css": {
    "sha256": "1e869610f33058303fe9455c9c1a8cd5e54b64f1c186a4bc1e52a834ecc54bc3",
@@ -53,8 +52,8 @@
    "size": 1371
   },
   "public/js/app.js": {
-   "sha256": "b12fb0f80fdec361246b617151c8545d7de35d9310bd1c4dc490e52f824ee67c",
-   "size": 11727
+   "sha256": "c9e6fa74150a74f6ce4514016ff61948f188408c9254eb104dec5a6a53c3b9c3",
+   "size": 12184
   },
   "public/js/icons.js": {
    "sha256": "cc6e450e6e09ccb5e24121a9c7cf062553a2b3715825d5a61ef59ca5244d790d",
@@ -85,7 +84,7 @@
    "size": 1348
   },
   "public/shared/model.js": {
-   "sha256": "dafa93899c949ddd5bfc5daf5586090795a5c7e658289b716d6a69833498b028",
+   "sha256": "697ac9cba615650863417805746113909477eccd9c8e710b4371a61474bb5a5b",
    "size": 5034
   },
   "public/shared/timer.js": {

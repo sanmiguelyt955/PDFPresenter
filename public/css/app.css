@@ -197,3 +197,5 @@ body.perf button.primary:hover, body.perf .projector:hover { background: #ff9478
 .notes { margin: 4px 0 0; padding-left: 20px; display: grid; gap: 4px; }
 .verrow { display: flex; align-items: center; justify-content: space-between; gap: 6px; margin-top: 6px; }
 .verrow button { padding: 3px 8px; font-size: 12px; }
+.vers { display: grid; grid-template-columns: auto 1fr; gap: 6px 12px; background: var(--panel2); border-radius: 12px; padding: 12px 14px; font-size: 15px; }
+.vers span { color: var(--muted); } .vers b { font-variant-numeric: tabular-nums; } .vers b.new { color: var(--ok); }

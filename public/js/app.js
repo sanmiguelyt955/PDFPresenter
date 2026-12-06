@@ -121,13 +121,17 @@ function openUpdateDialog() {
       if (!data.restarting) setTimeout(() => location.reload(), 1200);
     } catch (e) { status.textContent = 'No se pudo actualizar: ' + e.message + ' No se cambió nada.'; go.disabled = later.disabled = false; go.textContent = 'Reintentar'; }
   } }, 'Actualizar ahora');
-  const body = !update ? [h('p', {}, 'No se pudo comprobar. Revisa tu conexión a internet.')]
-    : update.error ? [h('p', {}, `Tienes la versión ${update.current}.`), h('p', { class: 'muted' }, 'No se pudo comprobar si hay otra: ' + update.error)]
+  // Las dos versiones, una debajo de otra, para ver que de verdad es distinta (solo se ofrece si la publicada es más nueva).
+  const versions = (latest, label) => h('div', { class: 'vers' },
+    h('span', {}, 'Versión actual:'), h('b', {}, update?.current ?? VERSION),
+    h('span', {}, label), h('b', { class: update?.available ? 'new' : '' }, latest));
+  const body = !update ? [versions('—', 'Versión de la actualización:'), h('p', {}, 'No se pudo comprobar. Revisa tu conexión a internet.')]
+    : update.error ? [versions('—', 'Versión de la actualización:'), h('p', { class: 'muted' }, 'No se pudo comprobar si hay otra: ' + update.error)]
     : update.available ? [
-      h('p', {}, `Tienes la versión ${update.current}. La nueva es la ${update.latest}`, update.date ? `, publicada el ${update.date}.` : '.'),
+      versions(update.latest + (update.date ? `  (publicada el ${update.date})` : ''), 'Versión de la actualización:'),
       update.notes.length ? [h('b', {}, 'Novedades'), h('ul', { class: 'notes' }, update.notes.map(n => h('li', {}, n)))] : null,
       h('p', { class: 'muted small' }, 'Se descargan solo los archivos que cambiaron. Tus PDF guardados y tus ajustes no se tocan, y se guarda una copia de la versión anterior.')]
-    : [h('p', {}, `Tienes la versión más reciente (${update.current}). ✔`)];
+    : [versions(update.latest, 'Versión publicada:'), h('p', {}, '✔ Son la misma: ya tienes la versión más reciente. No hay nada que actualizar.')];
   d.replaceChildren(h('div', { class: 'in' },
     h('h2', {}, update?.available ? `PDFPresenter ${update.latest} disponible` : 'Actualizaciones'), ...body, status,
     h('div', { class: 'row' }, later, go)));

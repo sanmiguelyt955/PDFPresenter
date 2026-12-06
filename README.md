@@ -9,7 +9,7 @@ Está pensado para **computadoras modestas**: el **modo rendimiento viene activa
 
 ## ⬇ Descargar para Windows
 
-**[Descargar PDFPresenter-Setup-1.2.0.exe](https://github.com/sanmiguelyt955/PDFPresenter/raw/main/instaladores/PDFPresenter-Setup-1.2.0.exe)** (23 MB) y ábrelo.
+**[Descargar PDFPresenter-Setup-1.2.1.exe](https://github.com/sanmiguelyt955/PDFPresenter/raw/main/instaladores/PDFPresenter-Setup-1.2.1.exe)** (23 MB) y ábrelo.
 No pide permisos de administrador y **no hace falta instalar nada más** (trae su propio Node.js). Crea un acceso directo en el escritorio y en el menú Inicio.
 
 > Windows puede mostrar «Windows protegió tu PC» porque el instalador no está firmado: pulsa **Más información → Ejecutar de todas formas**.
@@ -61,7 +61,7 @@ El botón de arriba («Modo rendimiento (720p)») abre el selector de calidad:
 ### Actualizaciones desde la app
 Como en la Play Store o la App Store: al abrir PDFPresenter (y cada 6 horas) se mira si hay una versión nueva. Si la hay, aparece arriba el botón verde **«Actualizar a X»** con las novedades; un clic y se instala sola, se reinicia y vuelve a abrirse. Se descargan solo los archivos que cambiaron (cada uno se comprueba con su huella SHA-256), tus PDF y ajustes no se tocan y se guarda una copia de la versión anterior. También puedes buscar a mano con **«Buscar actualizaciones»**, al pie de «Mis PDF».
 
-> Si tienes la 1.0.0 o la 1.1.0, instala una vez la 1.2.0 con el instalador: a partir de ahí se actualiza sola.
+> Si tienes la 1.0.0 o la 1.1.0, instala una vez la 1.2.1 con el instalador: a partir de ahí se actualiza sola.
 
 ## Instalar y abrir
 
